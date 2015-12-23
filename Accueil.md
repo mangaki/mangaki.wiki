@@ -11,12 +11,12 @@ En une phrase, Mangaki détermine les dix profils sur le site qui vous ressemble
 
 Quel que soit votre profil, vous pouvez contribuer à Mangaki :
 
-- Otaku
-- Data expert
-- Python
-- Algo
-- Data viz
-- Designer
+- [Otaku](#otaku)
+- [Data expert](#data-expert)
+- [Python](#python)
+- [Algo](#algo)
+- [Dataviz](#dataviz)
+- [Design](#design)
 
 ## Otaku
 
@@ -49,4 +49,14 @@ Toute la plateforme est open source, donc vous pouvez essayer de l'installer vou
 
 L'algorithme actuellement mis en place est celui des ***k* plus proches voisins** ([voir l'algo](https://github.com/mangaki/mangaki/blob/master/mangaki/mangaki/utils/recommendations.py)).
 
-On est progressivement en train de migrer vers un autre algo appelé **décomposition en valeurs singulières** (ou SVD pour *singular-value decomposition*, similaire à PCA, *principal components analysis*). J'expliquerai dans un notebook bientôt à quoi ça sert, en attendant vous pouvez aller à la fin de [ces slides](http://jill-jenn.net/_static/slides/mangaki.pdf).
+On est progressivement en train de migrer vers un autre algo appelé **décomposition en valeurs singulières** (ou SVD pour *singular-value decomposition*, similaire à PCA, *principal components analysis*). J'expliquerai dans un notebook bientôt à quoi ça sert, en attendant vous pouvez aller à la fin de [ces slides](http://jill-jenn.net/_static/slides/mangaki.pdf) et [voir l'algo](https://github.com/mangaki/mangaki/blob/master/mangaki/mangaki/utils/svd.py).
+
+## Dataviz
+
+Vous avez une super idée de visualisation des données de Mangaki ? Essayez-la sur le jeu de données de test (bientôt disponible) et montrez-nous, on a hâte de voir ça !
+
+## Design
+
+Vous aimez les challenges CSS tels que [celui-ci](https://twitter.com/jjvie/status/678647912570712064) ?
+
+Certaines pages de Mangaki ne sont pas encore **responsive**. Le code des templates se trouve [ici](https://github.com/mangaki/mangaki/tree/master/mangaki/mangaki/templates).
