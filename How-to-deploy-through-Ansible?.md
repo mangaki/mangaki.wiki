@@ -1,4 +1,8 @@
-We will assume that you have Ansible installed on your machine, if not, please read your package manager's documentation to do so.
+# Requirements
+
+We will assume that you have **Ansible** installed on your machine, if not, please read your package manager's documentation to do so.
+
+- Mac OS X: `brew install ansible`
 
 # Deploying on beta.mangaki.fr
 
@@ -20,9 +24,9 @@ Storing the password should be done either in a password manager able to encrypt
 
 Head into the folder where `setup.py` is stored.
 
-Do a `python3 setup.py bdist` in your virtualenv, to get a nice Mangaki application packaged in a tar file.
+Do a `python setup.py bdist` in your virtualenv, to get a nice Mangaki application packaged in a tar file.
 
-Remember the path to the package (most likely `mangaki/dist/some_stuff.tar.gz`), we will note it down as `$PATH_TO_THE_MANGAKI_TAR_FILE` in the following commands.
+Remember the path to the package (most likely `../mangaki/dist/some_stuff.tar.gz`), we will note it down as `$PATH_TO_THE_MANGAKI_TAR_FILE` in the following commands.
 
 ## Deployment
 
@@ -32,7 +36,7 @@ Head into the `provisioning` folder in a terminal.
 
 The show starts now.
 
-The basic command is: `ansible-playbook site.yml -e mangaki_source_package_local=$PATH_TO_THE_MANGAKI_TAR_FILE --ask-vault-pass`.
+The basic command is: `ansible-playbook site.yml -e mangaki_source_package_local=$PATH_TO_THE_MANGAKI_TAR_FILE --ask-vault-pass -i inventories/staging/hosts -u root`.
 
 You can add many flags through `-e`, here is the most useful ones:
 
