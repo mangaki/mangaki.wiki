@@ -24,7 +24,8 @@ Storing the password should be done either in a password manager able to encrypt
 
 Head into the folder where `setup.py` is stored.
 
-Do a `python setup.py bdist` in your virtualenv, to get a nice Mangaki application packaged in a tar file.
+Do a `python setup.py bdist` in your virtualenv, to get a nice Mangaki application packaged in a tar file.  
+If you're using Mac OS X, you may use `python setup.py sdist` instead.
 
 Remember the path to the package (most likely `../mangaki/dist/some_stuff.tar.gz`), we will note it down as `$PATH_TO_THE_MANGAKI_TAR_FILE` in the following commands.
 
