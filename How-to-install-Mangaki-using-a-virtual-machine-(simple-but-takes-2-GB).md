@@ -1,5 +1,7 @@
 # VM install
 
+As of August 2018, our VM is working!
+
 Requires [Vagrant](https://www.vagrantup.com/downloads.html).
 
     vagrant up
