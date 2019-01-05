@@ -1,6 +1,6 @@
 # VM install
 
-As of August 2018, our VM is working! But not on Windows, because of Ansible.
+As of January 2019, our VM is working! But not on Windows, because of Ansible.
 
 Requires [Vagrant](https://www.vagrantup.com/downloads.html), which in turn requires something like VirtualBox.
 
